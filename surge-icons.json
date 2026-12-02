@@ -39,6 +39,10 @@
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Bing.png"
     },
     {
+      "name": "CCTV",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/CCTV.png"
+    },
+    {
       "name": "Clash",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Clash.png"
     },
@@ -73,6 +77,14 @@
     {
       "name": "Docker",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Docker.png"
+    },
+    {
+      "name": "Douyin",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Douyin.png"
+    },
+    {
+      "name": "Douyu",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Douyu.png"
     },
     {
       "name": "Dropbox",
@@ -143,6 +155,10 @@
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Hulu.png"
     },
     {
+      "name": "Huya",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Huya.png"
+    },
+    {
       "name": "iCloud",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/iCloud.png"
     },
@@ -161,6 +177,18 @@
     {
       "name": "KakaoTalk",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/KakaoTalk.png"
+    },
+    {
+      "name": "Kuaishou",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Kuaishou.png"
+    },
+    {
+      "name": "KugouMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/KugouMusic.png"
+    },
+    {
+      "name": "KuwoMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/KuwoMusic.png"
     },
     {
       "name": "Line",
@@ -191,12 +219,20 @@
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Microsoft.png"
     },
     {
+      "name": "Migu",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Migu.png"
+    },
+    {
       "name": "Mihomo",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Mihomo.png"
     },
     {
       "name": "Muse",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Muse.png"
+    },
+    {
+      "name": "NeteaseMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/NeteaseMusic.png"
     },
     {
       "name": "Netflix",
@@ -239,6 +275,10 @@
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/PrimeVideo.png"
     },
     {
+      "name": "QQMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/QQMusic.png"
+    },
+    {
       "name": "QuantumultX",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/QuantumultX.png"
     },
@@ -265,6 +305,10 @@
     {
       "name": "Slack",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Slack.png"
+    },
+    {
+      "name": "SohuVideo",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/SohuVideo.png"
     },
     {
       "name": "SpeedTest",
@@ -303,6 +347,10 @@
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/TelegramClassic.png"
     },
     {
+      "name": "TencentVideo",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/TencentVideo.png"
+    },
+    {
       "name": "Threads",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Threads.png"
     },
@@ -337,6 +385,14 @@
     {
       "name": "Xbox",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Xbox.png"
+    },
+    {
+      "name": "Xigua",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Xigua.png"
+    },
+    {
+      "name": "Ximalaya",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Ximalaya.png"
     },
     {
       "name": "YOUKU",
@@ -437,6 +493,10 @@
     {
       "name": "UrlTest",
       "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/UrlTest.png"
+    },
+    {
+      "name": "StreamingCN",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/StreamingCN.png"
     },
     {
       "name": "AE",

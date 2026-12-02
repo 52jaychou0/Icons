@@ -24,7 +24,30 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 
 ## 预览
 
-### App (88)
+### 中国大陆流媒体 (18)
+
+<p>
+<img src="App/TencentVideo.png" width="48" title="TencentVideo" alt="TencentVideo">
+<img src="App/iQIYI.png" width="48" title="iQIYI" alt="iQIYI">
+<img src="App/YOUKU.png" width="48" title="YOUKU" alt="YOUKU">
+<img src="App/MangoTV.png" width="48" title="MangoTV" alt="MangoTV">
+<img src="App/bilibili.png" width="48" title="bilibili" alt="bilibili">
+<img src="App/Xigua.png" width="48" title="Xigua" alt="Xigua">
+<img src="App/Migu.png" width="48" title="Migu" alt="Migu">
+<img src="App/SohuVideo.png" width="48" title="SohuVideo" alt="SohuVideo">
+<img src="App/CCTV.png" width="48" title="CCTV" alt="CCTV">
+<img src="App/Douyin.png" width="48" title="Douyin" alt="Douyin">
+<img src="App/Kuaishou.png" width="48" title="Kuaishou" alt="Kuaishou">
+<img src="App/NeteaseMusic.png" width="48" title="NeteaseMusic" alt="NeteaseMusic">
+<img src="App/QQMusic.png" width="48" title="QQMusic" alt="QQMusic">
+<img src="App/KugouMusic.png" width="48" title="KugouMusic" alt="KugouMusic">
+<img src="App/KuwoMusic.png" width="48" title="KuwoMusic" alt="KuwoMusic">
+<img src="App/Huya.png" width="48" title="Huya" alt="Huya">
+<img src="App/Douyu.png" width="48" title="Douyu" alt="Douyu">
+<img src="App/Ximalaya.png" width="48" title="Ximalaya" alt="Ximalaya">
+</p>
+
+### App (102)
 
 <p>
 <img src="App/Amazon.png" width="48" title="Amazon" alt="Amazon">
@@ -36,6 +59,7 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/AppStore.png" width="48" title="AppStore" alt="AppStore">
 <img src="App/bilibili.png" width="48" title="bilibili" alt="bilibili">
 <img src="App/Bing.png" width="48" title="Bing" alt="Bing">
+<img src="App/CCTV.png" width="48" title="CCTV" alt="CCTV">
 <img src="App/Clash.png" width="48" title="Clash" alt="Clash">
 <img src="App/ClashHako.png" width="48" title="ClashHako" alt="ClashHako">
 <img src="App/Claude.png" width="48" title="Claude" alt="Claude">
@@ -45,6 +69,8 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Discord.png" width="48" title="Discord" alt="Discord">
 <img src="App/DisneyPlus.png" width="48" title="Disney+" alt="Disney+">
 <img src="App/Docker.png" width="48" title="Docker" alt="Docker">
+<img src="App/Douyin.png" width="48" title="Douyin" alt="Douyin">
+<img src="App/Douyu.png" width="48" title="Douyu" alt="Douyu">
 <img src="App/Dropbox.png" width="48" title="Dropbox" alt="Dropbox">
 <img src="App/eBay.png" width="48" title="eBay" alt="eBay">
 <img src="App/Egern.png" width="48" title="Egern" alt="Egern">
@@ -62,11 +88,15 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Hiddify.png" width="48" title="Hiddify" alt="Hiddify">
 <img src="App/HomeKit.png" width="48" title="HomeKit" alt="HomeKit">
 <img src="App/Hulu.png" width="48" title="Hulu" alt="Hulu">
+<img src="App/Huya.png" width="48" title="Huya" alt="Huya">
 <img src="App/iCloud.png" width="48" title="iCloud" alt="iCloud">
 <img src="App/Instagram.png" width="48" title="Instagram" alt="Instagram">
 <img src="App/iQIYI.png" width="48" title="iQIYI" alt="iQIYI">
 <img src="App/JD.png" width="48" title="JD" alt="JD">
 <img src="App/KakaoTalk.png" width="48" title="KakaoTalk" alt="KakaoTalk">
+<img src="App/Kuaishou.png" width="48" title="Kuaishou" alt="Kuaishou">
+<img src="App/KugouMusic.png" width="48" title="KugouMusic" alt="KugouMusic">
+<img src="App/KuwoMusic.png" width="48" title="KuwoMusic" alt="KuwoMusic">
 <img src="App/Line.png" width="48" title="Line" alt="Line">
 <img src="App/Loon.png" width="48" title="Loon" alt="Loon">
 <img src="App/MangoTV.png" width="48" title="MangoTV" alt="MangoTV">
@@ -74,8 +104,10 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Messenger.png" width="48" title="Messenger" alt="Messenger">
 <img src="App/Meta.png" width="48" title="Meta" alt="Meta">
 <img src="App/Microsoft.png" width="48" title="Microsoft" alt="Microsoft">
+<img src="App/Migu.png" width="48" title="Migu" alt="Migu">
 <img src="App/Mihomo.png" width="48" title="Mihomo" alt="Mihomo">
 <img src="App/Muse.png" width="48" title="Muse" alt="Muse">
+<img src="App/NeteaseMusic.png" width="48" title="NeteaseMusic" alt="NeteaseMusic">
 <img src="App/Netflix.png" width="48" title="Netflix" alt="Netflix">
 <img src="App/Notion.png" width="48" title="Notion" alt="Notion">
 <img src="App/OneDrive.png" width="48" title="OneDrive" alt="OneDrive">
@@ -86,6 +118,7 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Pinterest.png" width="48" title="Pinterest" alt="Pinterest">
 <img src="App/PlayStation.png" width="48" title="PlayStation" alt="PlayStation">
 <img src="App/PrimeVideo.png" width="48" title="PrimeVideo" alt="PrimeVideo">
+<img src="App/QQMusic.png" width="48" title="QQMusic" alt="QQMusic">
 <img src="App/QuantumultX.png" width="48" title="QuantumultX" alt="QuantumultX">
 <img src="App/Reddit.png" width="48" title="Reddit" alt="Reddit">
 <img src="App/Rockstar.png" width="48" title="Rockstar" alt="Rockstar">
@@ -93,6 +126,7 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Shadowrocket.png" width="48" title="Shadowrocket" alt="Shadowrocket">
 <img src="App/sing-box.png" width="48" title="sing-box" alt="sing-box">
 <img src="App/Slack.png" width="48" title="Slack" alt="Slack">
+<img src="App/SohuVideo.png" width="48" title="SohuVideo" alt="SohuVideo">
 <img src="App/SpeedTest.png" width="48" title="SpeedTest" alt="SpeedTest">
 <img src="App/Spotify.png" width="48" title="Spotify" alt="Spotify">
 <img src="App/Starbucks.png" width="48" title="Starbucks" alt="Starbucks">
@@ -102,6 +136,7 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/Teams.png" width="48" title="Teams" alt="Teams">
 <img src="App/Telegram.png" width="48" title="Telegram" alt="Telegram">
 <img src="App/TelegramClassic.png" width="48" title="TelegramClassic" alt="TelegramClassic">
+<img src="App/TencentVideo.png" width="48" title="TencentVideo" alt="TencentVideo">
 <img src="App/Threads.png" width="48" title="Threads" alt="Threads">
 <img src="App/TikTok.png" width="48" title="TikTok" alt="TikTok">
 <img src="App/Twitch.png" width="48" title="Twitch" alt="Twitch">
@@ -111,13 +146,15 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="App/WireGuard.png" width="48" title="WireGuard" alt="WireGuard">
 <img src="App/X.png" width="48" title="X" alt="X">
 <img src="App/Xbox.png" width="48" title="Xbox" alt="Xbox">
+<img src="App/Xigua.png" width="48" title="Xigua" alt="Xigua">
+<img src="App/Ximalaya.png" width="48" title="Ximalaya" alt="Ximalaya">
 <img src="App/YOUKU.png" width="48" title="YOUKU" alt="YOUKU">
 <img src="App/YouTube.png" width="48" title="YouTube" alt="YouTube">
 <img src="App/YouTubeMusic.png" width="48" title="YouTubeMusic" alt="YouTubeMusic">
 <img src="App/Zoom.png" width="48" title="Zoom" alt="Zoom">
 </p>
 
-### Group (21)
+### Group (22)
 
 <p>
 <img src="Group/AI.png" width="48" title="AI" alt="AI">
@@ -141,6 +178,7 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="Group/Streaming.png" width="48" title="Streaming" alt="Streaming">
 <img src="Group/Test.png" width="48" title="Test" alt="Test">
 <img src="Group/UrlTest.png" width="48" title="UrlTest" alt="UrlTest">
+<img src="Group/StreamingCN.png" width="48" title="StreamingCN" alt="StreamingCN">
 </p>
 
 ### Region (29)
@@ -177,10 +215,9 @@ https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png
 <img src="Region/VN.png" width="48" title="VN" alt="VN">
 </p>
 
-
 ## 素材来源与许可
 
 - 品牌标志来自 [Simple Icons](https://github.com/simple-icons/simple-icons)（CC0）、[gilbarbara/logos](https://github.com/gilbarbara/logos)（CC0）、[homarr-labs/dashboard-icons](https://github.com/homarr-labs/dashboard-icons) 及各开源项目自带图标；品牌标志的商标权归各公司所有，仅供个人配置使用。
 - 策略组图标来自 [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji)（MIT）。
 - 国旗来自 [flag-icons](https://github.com/lipis/flag-icons)（MIT）。
-- 部分闭源应用（Surge、Loon、Quantumult X 等）使用自制字母徽章代替官方图标。
+- 部分闭源应用（Surge、Loon、Quantumult X、腾讯视频、QQ音乐等）没有开源官方图标，使用自制品牌色徽章代替。
