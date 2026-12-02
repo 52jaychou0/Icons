@@ -1,0 +1,558 @@
+{
+  "name": "JayChou Icons",
+  "description": "144x144 transparent PNG icons for apps, proxy groups and regions",
+  "icons": [
+    {
+      "name": "Amazon",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Amazon.png"
+    },
+    {
+      "name": "AmazonMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/AmazonMusic.png"
+    },
+    {
+      "name": "anigamer",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/anigamer.png"
+    },
+    {
+      "name": "Apple",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Apple.png"
+    },
+    {
+      "name": "AppleRadio",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/AppleRadio.png"
+    },
+    {
+      "name": "AppleTV",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/AppleTV.png"
+    },
+    {
+      "name": "AppStore",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/AppStore.png"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/bilibili.png"
+    },
+    {
+      "name": "Bing",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Bing.png"
+    },
+    {
+      "name": "Clash",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Clash.png"
+    },
+    {
+      "name": "ClashHako",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/ClashHako.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Claude.png"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Cloudflare.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Copilot.png"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/DeepSeek.png"
+    },
+    {
+      "name": "Discord",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Discord.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/DisneyPlus.png"
+    },
+    {
+      "name": "Docker",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Docker.png"
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Dropbox.png"
+    },
+    {
+      "name": "eBay",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/eBay.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Egern.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Emby.png"
+    },
+    {
+      "name": "EpicGames",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/EpicGames.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Facebook.png"
+    },
+    {
+      "name": "FlClash",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/FlClash.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Gemini.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/GitHub.png"
+    },
+    {
+      "name": "GitLab",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/GitLab.png"
+    },
+    {
+      "name": "Gmail",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Gmail.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Google.png"
+    },
+    {
+      "name": "GoogleDrive",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/GoogleDrive.png"
+    },
+    {
+      "name": "HBOMax",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/HBOMax.png"
+    },
+    {
+      "name": "Hiddify",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Hiddify.png"
+    },
+    {
+      "name": "HomeKit",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/HomeKit.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Hulu.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/iCloud.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Instagram.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/iQIYI.png"
+    },
+    {
+      "name": "JD",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/JD.png"
+    },
+    {
+      "name": "KakaoTalk",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/KakaoTalk.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Line.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Loon.png"
+    },
+    {
+      "name": "MangoTV",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/MangoTV.png"
+    },
+    {
+      "name": "McDonalds",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/McDonalds.png"
+    },
+    {
+      "name": "Messenger",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Messenger.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Meta.png"
+    },
+    {
+      "name": "Microsoft",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Microsoft.png"
+    },
+    {
+      "name": "Mihomo",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Mihomo.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Muse.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Netflix.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Notion.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/OneDrive.png"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/OpenAI.png"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/ParamountPlus.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/PayPal.png"
+    },
+    {
+      "name": "PikPak",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/PikPak.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Pinterest.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/PlayStation.png"
+    },
+    {
+      "name": "PrimeVideo",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/PrimeVideo.png"
+    },
+    {
+      "name": "QuantumultX",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/QuantumultX.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Reddit.png"
+    },
+    {
+      "name": "Rockstar",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Rockstar.png"
+    },
+    {
+      "name": "SamsClub",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/SamsClub.png"
+    },
+    {
+      "name": "Shadowrocket",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Shadowrocket.png"
+    },
+    {
+      "name": "sing-box",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/sing-box.png"
+    },
+    {
+      "name": "Slack",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Slack.png"
+    },
+    {
+      "name": "SpeedTest",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/SpeedTest.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Spotify.png"
+    },
+    {
+      "name": "Starbucks",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Starbucks.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Stash.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Steam.png"
+    },
+    {
+      "name": "Surge",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Surge.png"
+    },
+    {
+      "name": "Teams",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Teams.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Telegram.png"
+    },
+    {
+      "name": "TelegramClassic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/TelegramClassic.png"
+    },
+    {
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Threads.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/TikTok.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Twitch.png"
+    },
+    {
+      "name": "Walmart",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Walmart.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/WeTV.png"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/WhatsApp.png"
+    },
+    {
+      "name": "WireGuard",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/WireGuard.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/X.png"
+    },
+    {
+      "name": "Xbox",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Xbox.png"
+    },
+    {
+      "name": "YOUKU",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/YOUKU.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/YouTube.png"
+    },
+    {
+      "name": "YouTubeMusic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/YouTubeMusic.png"
+    },
+    {
+      "name": "Zoom",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/App/Zoom.png"
+    },
+    {
+      "name": "AI",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/AI.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Airport.png"
+    },
+    {
+      "name": "Auto",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Auto.png"
+    },
+    {
+      "name": "Direct",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Direct.png"
+    },
+    {
+      "name": "Domestic",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Domestic.png"
+    },
+    {
+      "name": "Download",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Download.png"
+    },
+    {
+      "name": "Earth",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Earth.png"
+    },
+    {
+      "name": "Fallback",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Fallback.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Final.png"
+    },
+    {
+      "name": "Game",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Game.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Global.png"
+    },
+    {
+      "name": "LoadBalance",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/LoadBalance.png"
+    },
+    {
+      "name": "Planet",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Planet.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Proxy.png"
+    },
+    {
+      "name": "Reject",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Reject.png"
+    },
+    {
+      "name": "Select",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Select.png"
+    },
+    {
+      "name": "Shopping",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Shopping.png"
+    },
+    {
+      "name": "Social",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Social.png"
+    },
+    {
+      "name": "Streaming",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Streaming.png"
+    },
+    {
+      "name": "Test",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/Test.png"
+    },
+    {
+      "name": "UrlTest",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Group/UrlTest.png"
+    },
+    {
+      "name": "AE",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/AE.png"
+    },
+    {
+      "name": "AR",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/AR.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/AU.png"
+    },
+    {
+      "name": "BR",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/BR.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/CA.png"
+    },
+    {
+      "name": "CH",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/CH.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/CN.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/DE.png"
+    },
+    {
+      "name": "FI",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/FI.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/FR.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/HK.png"
+    },
+    {
+      "name": "IN",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/IN.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/JP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/KR.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/MO.png"
+    },
+    {
+      "name": "MY",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/MY.png"
+    },
+    {
+      "name": "NG",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/NG.png"
+    },
+    {
+      "name": "NL",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/NL.png"
+    },
+    {
+      "name": "PH",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/PH.png"
+    },
+    {
+      "name": "PL",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/PL.png"
+    },
+    {
+      "name": "SE",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/SE.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/SG.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/TH.png"
+    },
+    {
+      "name": "TR",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/TR.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/TW.png"
+    },
+    {
+      "name": "UA",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/UA.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/UK.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/US.png"
+    },
+    {
+      "name": "VN",
+      "url": "https://raw.githubusercontent.com/52jaychou0/Icons/main/Region/VN.png"
+    }
+  ]
+}
